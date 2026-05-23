@@ -28,4 +28,9 @@ def dividir():
     resultado_num=int(numero1.get()) / int(numero2.get())
     lbl_res.config(text=resultado_num)
 
-    
+
+#VARIABLES
+
+numero1=tk.IntVar()
+numero2=tk.IntVar()
+
