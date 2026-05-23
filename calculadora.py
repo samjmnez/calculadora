@@ -34,3 +34,4 @@ def dividir():
 numero1=tk.IntVar()
 numero2=tk.IntVar()
 
+#hola 2
